@@ -27,11 +27,11 @@ export default function ServicesSection({ dict }: ServicesSectionProps) {
   return (
     <SectionCard title={dict.srv_title} className="mt-6">
       {/* Service Cards */}
-      <div className="grid grid-cols-1 gap-4 text-sm md:grid-cols-2">
+      <div className="grid grid-cols-1 text-sm md:grid-cols-2">
         {services.map(({ title, desc, icon: Icon }, index) => (
           <div
             key={index}
-            className="group rounded-lg border border-gray-800/40 bg-[#0f1115] p-5 transition-all duration-300 hover:border-cyan-500/30 hover:bg-[#12151b]"
+            className="group border-b border-gray-800/40 p-5 transition-all duration-300 last:border-b-0 hover:bg-[#12151b]/40 md:border-b-0 md:[&:nth-child(-n+2)]:border-b md:[&:nth-child(odd)]:border-r"
           >
             <div className="mb-2 flex items-center gap-3">
               <div className="flex h-7 w-7 items-center justify-center rounded-md border border-cyan-800/30 bg-cyan-950/40 text-cyan-400 transition-colors duration-300 group-hover:bg-cyan-500 group-hover:text-[#0f1115]">

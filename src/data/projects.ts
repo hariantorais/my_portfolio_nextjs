@@ -16,7 +16,7 @@ export const getProjectsData = (dict: DictionaryData): ProjectData[] => [
     category: dict.cat_finance,
     imageSrc: "/images/spp.png",
     description: dict.mdl_spp_desc,
-    techStack: ["Laravel", "React.js", "MySQL"],
+    techStack: ["Next.js", "TypeScript", "PostgreSQL", "Tailwind CSS"],
   },
   {
     id: "ppdb",
@@ -24,7 +24,7 @@ export const getProjectsData = (dict: DictionaryData): ProjectData[] => [
     category: dict.cat_academic,
     imageSrc: "/images/ppdb.png",
     description: dict.mdl_ppdb_desc,
-    techStack: ["Laravel", "React.js", "MySQL"],
+    techStack: ["Next.js", "PostgreSQL", "Laravel", "Node.js"],
   },
   {
     id: "rapor",
@@ -32,7 +32,7 @@ export const getProjectsData = (dict: DictionaryData): ProjectData[] => [
     category: dict.cat_mgmt,
     imageSrc: "/images/rapor.png",
     description: dict.mdl_rapor_desc,
-    techStack: ["Laravel", "React.js"],
+    techStack: ["Laravel", "React.js", "PostgreSQL"],
   },
   {
     id: "inventaris",
@@ -40,7 +40,7 @@ export const getProjectsData = (dict: DictionaryData): ProjectData[] => [
     category: dict.cat_retail,
     imageSrc: "/images/inventaris.png",
     description: dict.mdl_inv_desc,
-    techStack: ["Laravel", "JavaScript"],
+    techStack: ["Next.js", "PostgreSQL", "Prisma", "Tailwind CSS"],
   },
   {
     id: "pos",
@@ -48,7 +48,7 @@ export const getProjectsData = (dict: DictionaryData): ProjectData[] => [
     category: dict.cat_ecommerce,
     imageSrc: "/images/pos.png",
     description: dict.mdl_pos_desc,
-    techStack: ["Laravel", "React.js"],
+    techStack: ["Next.js", "TypeScript", "PostgreSQL", "React.js"],
   },
   {
     id: "travel",
@@ -56,6 +56,6 @@ export const getProjectsData = (dict: DictionaryData): ProjectData[] => [
     category: dict.cat_logistics,
     imageSrc: "/images/travel.png",
     description: dict.mdl_trv_desc,
-    techStack: ["Laravel", "JavaScript"],
+    techStack: ["Next.js", "PostgreSQL", "Laravel", "Node.js"],
   },
 ];

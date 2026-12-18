@@ -16,15 +16,17 @@ export default function PortfolioGrid({
   closeLabel,
 }: PortfolioGridProps) {
   const [activeModal, setActiveModal] = useState<string | null>(null);
+  const selectedProject = projects.find((p) => p.id === activeModal) ?? null;
 
   return (
     <>
       <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 md:grid-cols-3">
         {projects.map((project) => (
-          <div
+          <button
+            type="button"
             key={project.id}
             onClick={() => setActiveModal(project.id)}
-            className="group relative cursor-pointer overflow-hidden rounded-xl border border-gray-800/80 bg-[#0f1115] shadow-md transition-all duration-300 hover:border-cyan-500/30"
+            className="group relative cursor-pointer overflow-hidden rounded-xl border border-gray-800/80 bg-[#0f1115] text-left shadow-md transition-all duration-300 hover:border-cyan-500/30 focus:outline-none focus:ring-2 focus:ring-cyan-500/50"
           >
             <div className="relative h-40 overflow-hidden">
               <Image
@@ -51,22 +53,21 @@ export default function PortfolioGrid({
                 <HiArrowUpRight size={14} />
               </div>
             </div>
-          </div>
+          </button>
         ))}
       </div>
 
-      {projects.map((project) => (
+      {selectedProject && (
         <ProjectModal
-          key={`modal-${project.id}`}
-          isOpen={activeModal === project.id}
+          isOpen={true}
           onClose={() => setActiveModal(null)}
-          title={project.title}
-          imageSrc={project.imageSrc}
-          description={project.description}
-          techStack={project.techStack}
+          title={selectedProject.title}
+          imageSrc={selectedProject.imageSrc}
+          description={selectedProject.description}
+          techStack={selectedProject.techStack}
           closeLabel={closeLabel}
         />
-      ))}
+      )}
     </>
   );
 }

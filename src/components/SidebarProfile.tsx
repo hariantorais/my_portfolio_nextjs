@@ -1,12 +1,9 @@
 import Image from "next/image";
-import {
-  HiOutlineBadgeCheck,
-  HiOutlineLocationMarker,
-  HiOutlineMail,
-} from "react-icons/hi";
 import { DictionaryData } from "@/src/app/[lang]/dictionaries";
 import { getActionButtonsData, socialLinksData } from "@/src/data/sidebar";
 import LanguageSwitcher from "./LanguageSwitcher";
+import TechBackground from "./TechBackground";
+import ThemeToggle from "./ThemeToggle";
 
 interface SidebarProfileProps {
   lang: "en" | "id";
@@ -18,14 +15,17 @@ export default function SidebarProfile({ lang, dict }: SidebarProfileProps) {
 
   return (
     <div className="py-8 lg:sticky lg:top-0 lg:col-span-4 lg:h-screen">
-      <div className="custom-scrollbar group/card relative flex h-full flex-col overflow-y-auto rounded-2xl border border-gray-800/60 bg-gradient-to-b from-[#1a1f2c] to-[#11141d] shadow-[0_20px_50px_rgba(0,0,0,0.5)] backdrop-blur-md transition-all duration-500 hover:border-cyan-500/30">
-        {/* Language Switcher */}
-        <div className="absolute right-4 top-4 z-10 opacity-80 transition hover:opacity-100">
+      <div className="custom-scrollbar group/card relative flex h-full flex-col overflow-y-auto rounded-2xl border border-gray-800/60 bg-gradient-to-b from-[#1a1f2c] to-[#11141d] shadow-lg shadow-black/20 backdrop-blur-md transition-all duration-500 hover:border-cyan-500/30">
+        <TechBackground />
+
+        {/* Language & Theme Switcher */}
+        <div className="absolute right-4 top-4 z-20 flex items-center gap-2 opacity-90 transition hover:opacity-100">
+          <ThemeToggle />
           <LanguageSwitcher currentLang={lang} />
         </div>
 
         {/* Main Content */}
-        <div className="flex w-full flex-1 flex-col items-center justify-center py-8">
+        <div className="relative z-10 flex w-full flex-1 flex-col items-center justify-center py-8">
           {/* 1. Avatar */}
           <div className="px-6 pb-5">
             <div className="relative mx-auto h-36 w-36 overflow-hidden rounded-full bg-gradient-to-tr from-cyan-500/20 via-zinc-700/40 to-cyan-400/40 p-[3px] shadow-inner transition-all duration-700 group-hover/card:from-cyan-500/50">
@@ -70,7 +70,7 @@ export default function SidebarProfile({ lang, dict }: SidebarProfileProps) {
         </div>
 
         {/* 4. Action Buttons - Sticky Bottom */}
-        <div className="mt-auto flex shrink-0 divide-x divide-gray-800/60 border-t border-gray-800 bg-zinc-950/20 text-sm">
+        <div className="relative z-10 mt-auto flex shrink-0 divide-x divide-gray-800/60 border-t border-gray-800 bg-zinc-950/20 text-sm">
           {actionButtons.map(({ href, label, icon: Icon, type }) => {
             const isPrimary = type === "primary";
             return (

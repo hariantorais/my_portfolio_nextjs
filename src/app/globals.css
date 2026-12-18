@@ -17,7 +17,159 @@
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   min-height: 100vh;
   margin: 0;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Light Mode Overrides - Emerald & Gold */
+html.light {
+  --background: #faf9f5;
+  --foreground: #1c1917;
+}
+
+html.light body {
+  background-color: #faf9f5 !important;
+  color: #1c1917 !important;
+}
+
+html.light .bg-\[\#0f1115\] {
+  background-color: #f5f5f0 !important;
+}
+
+html.light .group.rounded-lg.bg-\[\#0f1115\] {
+  background-color: transparent !important;
+}
+
+html.light .bg-\[\#161920\],
+html.light .from-\[\#1a1f2c\],
+html.light .from-\[\#161920\] {
+  background-color: #ffffff !important;
+  background-image: none !important;
+}
+
+html.light .bg-clip-text.text-transparent {
+  background-image: linear-gradient(to right, #065f46, #059669) !important;
+  -webkit-text-fill-color: transparent !important;
+}
+
+html.light .from-cyan-950\/20,
+html.light .from-zinc-900\/10 {
+  background-color: #065f46 !important;
+  background-image: none !important;
+  color: #fcd34d !important;
+}
+
+html.light .from-cyan-950\/20 svg,
+html.light .from-cyan-950\/20 span,
+html.light .from-zinc-900\/10 svg,
+html.light .from-zinc-900\/10 span {
+  color: #fcd34d !important;
+}
+html.light p.bg-cyan-950\/30,
+html.light .bg-cyan-950\/30,
+html.light .bg-cyan-950\/40 {
+  background-color: #ecfdf5 !important;
+  border-color: #6ee7b7 !important;
+  color: #065f46 !important;
+}
+
+html.light .hover\:bg-\[\#12151b\]:hover,
+html.light .hover\:bg-\[\#12151b\]\/40:hover {
+  background-color: #f0fdf4 !important;
+}
+
+html.light .text-cyan-400,
+html.light .text-cyan-400\/90,
+html.light .text-cyan-400\/80 {
+  color: #059669 !important;
+}
+
+html.light .bg-cyan-400,
+html.light .bg-cyan-500,
+html.light .bg-cyan-600 {
+  background-color: #059669 !important;
+}
+
+html.light .ring-\[\#0f1115\] {
+  --tw-ring-color: #ffffff !important;
+}
+
+html.light .bg-zinc-800 {
+  background-color: #e2e8f0 !important;
+}
+
+html.light .bg-\[\#0f1115\]\/80 {
+  background-color: #f1f5f9 !important;
+}
+
+html.light [class*="shadow-"] {
+  box-shadow: 0 1px 3px 0 rgba(15, 23, 42, 0.05), 0 1px 2px -1px rgba(15, 23, 42, 0.03) !important;
+}
+
+html.light .bg-zinc-900\/40 {
+  background-color: transparent !important;
+}
+
+html.light .bg-zinc-900\/60,
+html.light .bg-zinc-950\/20 {
+  background-color: #f1f5f9 !important;
+}
+
+html.light .border-gray-800,
+html.light .border-gray-800\/80,
+html.light .border-gray-800\/60,
+html.light .border-gray-800\/50,
+html.light .border-gray-800\/40 {
+  border-color: transparent !important;
+}
+
+html.light .border-l.border-gray-800 {
+  border-color: #cbd5e1 !important;
+}
+
+html.light .border-b.border-gray-800,
+html.light .border-b.border-gray-800\/40,
+html.light .border-b.border-gray-800\/60,
+html.light .border-t.border-gray-800\/40,
+html.light .border-t.border-gray-800\/60 {
+  border-color: #e5e7eb !important;
+}
+
+html.light .text-white,
+html.light .text-gray-200,
+html.light .text-zinc-200 {
+  color: #0f172a !important;
+}
+
+html.light .text-gray-300,
+html.light .text-zinc-300 {
+  color: #334155 !important;
+}
+
+html.light .text-gray-400,
+html.light .text-zinc-400,
+html.light .text-gray-500,
+html.light .text-zinc-500 {
+  color: #64748b !important;
+}
+
+html.light button.bg-gray-800 {
+  background-color: #065f46 !important;
+  color: #fcd34d !important;
+}
+
+html.light button.bg-gray-800 {
+  background-color: #065f46 !important;
+  color: #fcd34d !important;
+}
+
+html.light section h2.text-white {
+  color: #065f46 !important;
+}
+
+html.light .bg-gray-800\/40 {
+  background-color: #065f46 !important;
+  color: #fcd34d !important;
 }

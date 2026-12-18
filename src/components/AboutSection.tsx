@@ -6,6 +6,10 @@ interface AboutSectionProps {
 }
 
 export default function AboutSection({ dict }: AboutSectionProps) {
+  const startYear = 2016;
+  const yearsOfExperience = Math.max(1, new Date().getFullYear() - startYear);
+  const yearLabel = dict.exp_years.replace(/^\d+\+?\s*/, "");
+
   return (
     <SectionCard title={dict.about.title}>
       {/* Paragraf Deskripsi */}
@@ -26,7 +30,9 @@ export default function AboutSection({ dict }: AboutSectionProps) {
           <span className="text-zinc-500 font-medium min-w-[90px]">
             {dict.label_exp}
           </span>
-          <span className="font-semibold text-cyan-400">7+ Years</span>
+          <span className="font-semibold text-cyan-400">
+            {yearsOfExperience}+ {yearLabel}
+          </span>
         </div>
 
         <div className="flex items-center gap-2 text-zinc-200">

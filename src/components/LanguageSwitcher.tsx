@@ -17,7 +17,7 @@ export default function LanguageSwitcher({
   };
 
   return (
-    <div className="flex bg-[#0f1115] border border-gray-800 rounded-full p-0.5 text-xs font-semibold tracking-wider w-max ml-auto mb-4">
+    <div className="flex bg-[#0f1115] border border-gray-800 rounded-full p-0.5 text-xs font-semibold tracking-wider w-max">
       <button
         onClick={() => handleLanguageChange("en")}
         className={`px-2.5 py-1 rounded-full transition-all ${

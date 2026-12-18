@@ -1,13 +1,9 @@
 import { IconType } from "react-icons";
 import {
-  FaPhp,
   FaLaravel,
-  FaJs,
   FaReact,
   FaNodeJs,
   FaDocker,
-  FaHtml5,
-  FaCss3Alt,
   FaGitAlt,
 } from "react-icons/fa";
 import {
@@ -17,11 +13,7 @@ import {
   SiMysql,
   SiPostgresql,
   SiPrisma,
-  SiExpress,
-  SiMongodb,
-  SiRedis,
-  SiVercel,
-  SiFigma,
+  SiN8N,
 } from "react-icons/si";
 
 export interface StackItem {
@@ -32,34 +24,13 @@ export interface StackItem {
 }
 
 export const stacksData: StackItem[] = [
-  // Language
-  { name: "PHP", url: "https://www.php.net", icon: FaPhp, color: "#777bb4" },
-  {
-    name: "JavaScript",
-    url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
-    icon: FaJs,
-    color: "#f7df1e",
-  },
+  // Frontend & Language
   {
     name: "TypeScript",
     url: "https://www.typescriptlang.org",
     icon: SiTypescript,
     color: "#3178c6",
   },
-  {
-    name: "HTML5",
-    url: "https://developer.mozilla.org/en-US/docs/Glossary/HTML5",
-    icon: FaHtml5,
-    color: "#e34f26",
-  },
-  {
-    name: "CSS3",
-    url: "https://developer.mozilla.org/en-US/docs/Web/CSS",
-    icon: FaCss3Alt,
-    color: "#1572b6",
-  },
-
-  // Frontend Framework & Styling
   {
     name: "React.js",
     url: "https://react.dev",
@@ -81,31 +52,19 @@ export const stacksData: StackItem[] = [
 
   // Backend & Runtime
   {
-    name: "Node.js",
-    url: "https://nodejs.org",
-    icon: FaNodeJs,
-    color: "#339933",
-  },
-  {
-    name: "Express.js",
-    url: "https://expressjs.com",
-    icon: SiExpress,
-    color: "#ffffff",
-  },
-  {
     name: "Laravel",
     url: "https://laravel.com",
     icon: FaLaravel,
     color: "#ff2d20",
   },
+  {
+    name: "Node.js",
+    url: "https://nodejs.org",
+    icon: FaNodeJs,
+    color: "#339933",
+  },
 
   // Database & ORM
-  {
-    name: "MySQL",
-    url: "https://www.mysql.com",
-    icon: SiMysql,
-    color: "#4479a1",
-  },
   {
     name: "PostgreSQL",
     url: "https://www.postgresql.org",
@@ -113,12 +72,11 @@ export const stacksData: StackItem[] = [
     color: "#4169e1",
   },
   {
-    name: "MongoDB",
-    url: "https://www.mongodb.com",
-    icon: SiMongodb,
-    color: "#47a248",
+    name: "MySQL",
+    url: "https://www.mysql.com",
+    icon: SiMysql,
+    color: "#4479a1",
   },
-  { name: "Redis", url: "https://redis.io", icon: SiRedis, color: "#dc382d" },
   {
     name: "Prisma",
     url: "https://www.prisma.io",
@@ -126,24 +84,23 @@ export const stacksData: StackItem[] = [
     color: "#2d3748",
   },
 
-  // Tools & DevOps
+  // Automation & DevOps
+  {
+    name: "n8n",
+    url: "https://n8n.io",
+    icon: SiN8N,
+    color: "#ea4b71",
+  },
   {
     name: "Docker",
     url: "https://www.docker.com",
     icon: FaDocker,
     color: "#2496ed",
   },
-  { name: "Git", url: "https://git-scm.com", icon: FaGitAlt, color: "#f05032" },
   {
-    name: "Vercel",
-    url: "https://vercel.com",
-    icon: SiVercel,
-    color: "#ffffff",
-  },
-  {
-    name: "Figma",
-    url: "https://www.figma.com",
-    icon: SiFigma,
-    color: "#f24e1e",
+    name: "Git",
+    url: "https://git-scm.com",
+    icon: FaGitAlt,
+    color: "#f05032",
   },
 ];

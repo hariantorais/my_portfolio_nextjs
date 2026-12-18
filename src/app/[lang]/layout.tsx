@@ -1,5 +1,4 @@
 import { notFound } from "next/navigation";
-import "@/src/app/globals.css";
 import type { Metadata } from "next";
 
 export async function generateStaticParams() {
